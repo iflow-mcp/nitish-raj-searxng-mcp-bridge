@@ -1,5 +1,5 @@
 {
-  "name": "@nitish-raj/searxng-mcp-bridge",
+  "name": "@iflow-mcp/nitish-raj-searxng-mcp-bridge",
   "version": "0.10.19",
   "description": "MCP Server for SearxNG Bridge",
   "private": false,
